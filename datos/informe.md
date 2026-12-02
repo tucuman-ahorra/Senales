@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-02 02:15** (UTC) · 22 días con datos · 19.304 velas registradas · 737 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-02 02:45** (UTC) · 22 días con datos · 19.324 velas registradas · 738 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -10,7 +10,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
-| AUD/USD | 79 | 34.2% | 24.7% a 45.2% | -35.1% | por debajo del equilibrio |
+| AUD/USD | 80 | 35.0% | 25.5% a 45.9% | -33.5% | por debajo del equilibrio |
 | GBP/USD | 79 | 46.8% | 36.2% a 57.7% | -11.0% | no se puede afirmar nada todavía |
 | USD/JPY | 79 | 54.4% | 43.5% a 65.0% | +3.4% | no se puede afirmar nada todavía |
 | GBP/JPY | 77 | 54.5% | 43.5% a 65.2% | +3.6% | no se puede afirmar nada todavía |
@@ -20,7 +20,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | USD/CHF | 74 | 51.4% | 40.2% a 62.4% | -2.4% | no se puede afirmar nada todavía |
 | NZD/USD | 70 | 45.7% | 34.6% a 57.3% | -13.1% | no se puede afirmar nada todavía |
 | USD/CAD | 54 | 57.4% | 44.2% a 69.7% | +9.1% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 737 | 48.7% | 45.1% a 52.3% | -7.4% | por debajo del equilibrio |
+| TODOS LOS PARES | 738 | 48.8% | 45.2% a 52.4% | -7.3% | por debajo del equilibrio |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -60,7 +60,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
-| 00:00 a 06:00 | 21:00 a 03:00 | 216 | 45.8% |
+| 00:00 a 06:00 | 21:00 a 03:00 | 217 | 46.1% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 200 | 58.0% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 258 | 39.5% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 63 | 66.7% |
