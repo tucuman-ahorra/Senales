@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-02 21:45** (UTC) · 22 días con datos · 20.084 velas registradas · 752 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-02 22:15** (UTC) · 22 días con datos · 20.104 velas registradas · 754 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -13,14 +13,14 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | GBP/USD | 82 | 47.6% | 37.1% a 58.2% | -9.6% | no se puede afirmar nada todavía |
 | AUD/USD | 81 | 35.8% | 26.2% a 46.7% | -32.0% | por debajo del equilibrio |
 | USD/JPY | 81 | 55.6% | 44.7% a 65.9% | +5.6% | no se puede afirmar nada todavía |
-| GBP/JPY | 78 | 55.1% | 44.1% a 65.7% | +4.7% | no se puede afirmar nada todavía |
-| USD/CHF | 77 | 51.9% | 41.0% a 62.7% | -1.3% | no se puede afirmar nada todavía |
+| GBP/JPY | 79 | 54.4% | 43.5% a 65.0% | +3.4% | no se puede afirmar nada todavía |
+| USD/CHF | 78 | 51.3% | 40.4% a 62.1% | -2.6% | no se puede afirmar nada todavía |
 | EUR/USD | 77 | 37.7% | 27.7% a 48.8% | -28.4% | por debajo del equilibrio |
 | EUR/GBP | 75 | 57.3% | 46.1% a 67.9% | +8.9% | no se puede afirmar nada todavía |
 | EUR/JPY | 74 | 50.0% | 38.9% a 61.1% | -5.0% | no se puede afirmar nada todavía |
 | NZD/USD | 70 | 45.7% | 34.6% a 57.3% | -13.1% | no se puede afirmar nada todavía |
 | USD/CAD | 57 | 57.9% | 45.0% a 69.8% | +10.0% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 752 | 49.2% | 45.6% a 52.8% | -6.5% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 754 | 49.1% | 45.5% a 52.6% | -6.8% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -63,11 +63,11 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 | 00:00 a 06:00 | 21:00 a 03:00 | 221 | 47.1% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 205 | 57.6% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 263 | 40.3% |
-| 21:00 a 24:00 | 18:00 a 21:00 | 63 | 66.7% |
+| 21:00 a 24:00 | 18:00 a 21:00 | 65 | 64.6% |
 
 ## Cuántas señales entran por día
 
-Promedio de señales por día (todos los niveles): AUD/USD 3.7, EUR/GBP 3.4, EUR/JPY 3.4, EUR/USD 3.5, GBP/JPY 3.5, GBP/USD 3.7, NZD/USD 3.2, USD/CAD 2.6, USD/CHF 3.5, USD/JPY 3.7. **Total: 34.2 por día.**
+Promedio de señales por día (todos los niveles): AUD/USD 3.7, EUR/GBP 3.4, EUR/JPY 3.4, EUR/USD 3.5, GBP/JPY 3.6, GBP/USD 3.7, NZD/USD 3.2, USD/CAD 2.6, USD/CHF 3.5, USD/JPY 3.7. **Total: 34.3 por día.**
 
 > Los números de esta página son resultados *teóricos* (entrada al abrir la vela siguiente, vencimiento al cerrarla, empate = pérdida). No incluyen spread, retrasos ni diferencias de precio de tu plataforma. Ningún resultado de acá es garantía de ganancia.
 ## Modelo de 30 minutos (en vivo)
