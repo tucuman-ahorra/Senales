@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-03 01:45** (UTC) · 23 días con datos · 20.209 velas registradas · 766 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-03 02:15** (UTC) · 23 días con datos · 20.231 velas registradas · 767 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -18,9 +18,9 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | EUR/USD | 78 | 37.2% | 27.3% a 48.3% | -29.4% | por debajo del equilibrio |
 | EUR/GBP | 76 | 56.6% | 45.4% a 67.1% | +7.5% | no se puede afirmar nada todavía |
 | EUR/JPY | 74 | 50.0% | 38.9% a 61.1% | -5.0% | no se puede afirmar nada todavía |
-| NZD/USD | 73 | 43.8% | 33.0% a 55.2% | -16.7% | no se puede afirmar nada todavía |
+| NZD/USD | 74 | 44.6% | 33.8% a 55.9% | -15.3% | no se puede afirmar nada todavía |
 | USD/CAD | 57 | 57.9% | 45.0% a 69.8% | +10.0% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 766 | 49.0% | 45.4% a 52.5% | -7.0% | por debajo del equilibrio |
+| TODOS LOS PARES | 767 | 49.0% | 45.5% a 52.6% | -6.9% | por debajo del equilibrio |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -28,7 +28,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 |---|---|---|---|---|---|
 | EUR/USD | 41 | 34.1% | 21.6% a 49.5% | -35.1% | por debajo del equilibrio |
 | AUD/USD | 36 | 38.9% | 24.8% a 55.1% | -26.1% | no se puede afirmar nada todavía |
-| NZD/USD | 33 | 36.4% | 22.2% a 53.4% | -30.9% | no se puede afirmar nada todavía |
+| NZD/USD | 34 | 38.2% | 23.9% a 55.0% | -27.4% | no se puede afirmar nada todavía |
 | USD/CHF | 32 | 43.8% | 28.2% a 60.7% | -16.9% | no se puede afirmar nada todavía |
 | GBP/USD | 31 | 38.7% | 23.7% a 56.2% | -26.5% | no se puede afirmar nada todavía |
 | USD/JPY | 28 | 53.6% | 35.8% a 70.5% | +1.8% | muy pocos datos |
@@ -36,7 +36,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | GBP/JPY | 24 | 58.3% | 38.8% a 75.5% | +10.8% | muy pocos datos |
 | EUR/GBP | 16 | 56.2% | 33.2% a 76.9% | +6.9% | muy pocos datos |
 | USD/CAD | 16 | 37.5% | 18.5% a 61.4% | -28.7% | muy pocos datos |
-| TODOS LOS PARES | 284 | 44.0% | 38.4% a 49.8% | -16.4% | por debajo del equilibrio |
+| TODOS LOS PARES | 285 | 44.2% | 38.6% a 50.0% | -16.0% | por debajo del equilibrio |
 
 ## Muy fuerte (nivel 3)
 
@@ -44,15 +44,15 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 |---|---|---|---|---|---|
 | EUR/USD | 37 | 32.4% | 19.6% a 48.5% | -38.4% | por debajo del equilibrio |
 | USD/CHF | 28 | 39.3% | 23.6% a 57.6% | -25.4% | muy pocos datos |
-| GBP/USD | 27 | 33.3% | 18.6% a 52.2% | -36.7% | muy pocos datos |
+| NZD/USD | 27 | 40.7% | 24.5% a 59.3% | -22.6% | muy pocos datos |
 | AUD/USD | 27 | 48.1% | 30.7% a 66.0% | -8.5% | muy pocos datos |
-| NZD/USD | 26 | 38.5% | 22.4% a 57.5% | -26.9% | muy pocos datos |
+| GBP/USD | 27 | 33.3% | 18.6% a 52.2% | -36.7% | muy pocos datos |
 | USD/JPY | 25 | 56.0% | 37.1% a 73.3% | +6.4% | muy pocos datos |
 | EUR/JPY | 23 | 47.8% | 29.2% a 67.0% | -9.1% | muy pocos datos |
 | GBP/JPY | 18 | 55.6% | 33.7% a 75.4% | +5.6% | muy pocos datos |
 | EUR/GBP | 15 | 53.3% | 30.1% a 75.2% | +1.3% | muy pocos datos |
 | USD/CAD | 14 | 42.9% | 21.4% a 67.4% | -18.6% | muy pocos datos |
-| TODOS LOS PARES | 240 | 43.3% | 37.2% a 49.7% | -17.7% | por debajo del equilibrio |
+| TODOS LOS PARES | 241 | 43.6% | 37.5% a 49.9% | -17.2% | por debajo del equilibrio |
 
 ## Chequeo por franja horaria (todas las señales, todos los pares)
 
@@ -60,7 +60,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
-| 00:00 a 06:00 | 21:00 a 03:00 | 231 | 46.8% |
+| 00:00 a 06:00 | 21:00 a 03:00 | 232 | 47.0% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 205 | 57.6% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 263 | 40.3% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 67 | 64.2% |
