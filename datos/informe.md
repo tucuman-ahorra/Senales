@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-07 15:45** (UTC) · 25 días con datos · 22.587 velas registradas · 830 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-07 21:15** (UTC) · 25 días con datos · 22.807 velas registradas · 831 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -19,8 +19,8 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | EUR/GBP | 83 | 53.0% | 42.4% a 63.4% | +0.7% | no se puede afirmar nada todavía |
 | NZD/USD | 79 | 45.6% | 35.0% a 56.5% | -13.4% | no se puede afirmar nada todavía |
 | EUR/JPY | 78 | 51.3% | 40.4% a 62.1% | -2.6% | no se puede afirmar nada todavía |
-| USD/CAD | 65 | 56.9% | 44.8% a 68.2% | +8.2% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 830 | 49.4% | 46.0% a 52.8% | -6.1% | no se puede afirmar nada todavía |
+| USD/CAD | 66 | 56.1% | 44.1% a 67.4% | +6.5% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 831 | 49.3% | 45.9% a 52.7% | -6.3% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -62,7 +62,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 |---|---|---|---|
 | 00:00 a 06:00 | 21:00 a 03:00 | 248 | 48.4% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 241 | 54.8% |
-| 13:00 a 21:00 | 10:00 a 18:00 | 273 | 41.8% |
+| 13:00 a 21:00 | 10:00 a 18:00 | 274 | 41.6% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 68 | 64.7% |
 
 ## Cuántas señales entran por día
