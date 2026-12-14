@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-14 02:15** (UTC) · 30 días con datos · 26.677 velas registradas · 995 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-14 02:45** (UTC) · 30 días con datos · 26.697 velas registradas · 996 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -10,7 +10,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
-| AUD/USD | 111 | 42.3% | 33.6% a 51.6% | -19.5% | por debajo del equilibrio |
+| AUD/USD | 112 | 42.9% | 34.1% a 52.1% | -18.6% | por debajo del equilibrio |
 | EUR/USD | 107 | 37.4% | 28.8% a 46.8% | -29.0% | por debajo del equilibrio |
 | USD/CHF | 107 | 52.3% | 43.0% a 61.6% | -0.6% | no se puede afirmar nada todavía |
 | GBP/USD | 107 | 49.5% | 40.2% a 58.9% | -5.9% | no se puede afirmar nada todavía |
@@ -20,14 +20,14 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | GBP/JPY | 94 | 56.4% | 46.3% a 66.0% | +7.1% | no se puede afirmar nada todavía |
 | EUR/JPY | 88 | 53.4% | 43.1% a 63.5% | +1.5% | no se puede afirmar nada todavía |
 | USD/CAD | 83 | 50.6% | 40.1% a 61.1% | -3.9% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 995 | 49.8% | 46.7% a 53.0% | -5.3% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 996 | 49.9% | 46.8% a 53.0% | -5.2% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
 | EUR/USD | 57 | 36.8% | 25.5% a 49.8% | -30.0% | por debajo del equilibrio |
-| AUD/USD | 49 | 51.0% | 37.5% a 64.4% | -3.1% | no se puede afirmar nada todavía |
+| AUD/USD | 50 | 52.0% | 38.5% a 65.2% | -1.2% | no se puede afirmar nada todavía |
 | USD/CHF | 46 | 50.0% | 36.1% a 63.9% | -5.0% | no se puede afirmar nada todavía |
 | NZD/USD | 45 | 42.2% | 29.0% a 56.7% | -19.8% | no se puede afirmar nada todavía |
 | GBP/USD | 43 | 41.9% | 28.4% a 56.7% | -20.5% | no se puede afirmar nada todavía |
@@ -36,7 +36,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | EUR/JPY | 29 | 58.6% | 40.7% a 74.5% | +11.4% | muy pocos datos |
 | EUR/GBP | 26 | 50.0% | 32.1% a 67.9% | -5.0% | muy pocos datos |
 | USD/CAD | 24 | 45.8% | 27.9% a 64.9% | -12.9% | muy pocos datos |
-| TODOS LOS PARES | 384 | 48.4% | 43.5% a 53.4% | -8.0% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 385 | 48.6% | 43.6% a 53.6% | -7.7% | no se puede afirmar nada todavía |
 
 ## Muy fuerte (nivel 3)
 
@@ -60,7 +60,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
-| 00:00 a 06:00 | 21:00 a 03:00 | 283 | 49.1% |
+| 00:00 a 06:00 | 21:00 a 03:00 | 284 | 49.3% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 314 | 51.0% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 321 | 45.8% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 77 | 64.9% |
@@ -74,17 +74,17 @@ Promedio de señales por día (todos los niveles): AUD/USD 3.7, EUR/GBP 3.3, EUR
 
 Cada señal que el modelo marcó en datos recientes (todos posteriores a 2025, que el modelo nunca vio al entrenar), con su resultado teórico. **Esta es la prueba real.**
 
-**Total:** 267 señales · acierto **50.2%** (rango 44.2% a 56.1%) · ganancia esperada -4.6% por operación · equilibrio 52.6% → no se puede afirmar nada todavía.
+**Total:** 269 señales · acierto **50.6%** (rango 44.6% a 56.5%) · ganancia esperada -3.9% por operación · equilibrio 52.6% → no se puede afirmar nada todavía.
 
 | Par | Señales | Acierto |
 |---|---|---|
-| AUD/USD | 52 | 57.7% |
+| AUD/USD | 53 | 58.5% |
 | EUR/GBP | 32 | 59.4% |
 | EUR/JPY | 23 | 56.5% |
 | EUR/USD | 53 | 26.4% |
 | GBP/JPY | 11 | 36.4% |
 | GBP/USD | 37 | 64.9% |
-| NZD/USD | 34 | 41.2% |
+| NZD/USD | 35 | 42.9% |
 | USD/CAD | 7 | 57.1% |
 | USD/CHF | 11 | 72.7% |
 | USD/JPY | 7 | 57.1% |
