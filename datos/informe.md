@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-14 05:45** (UTC) · 30 días con datos · 26.817 velas registradas · 996 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-14 06:15** (UTC) · 30 días con datos · 26.837 velas registradas · 997 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -15,12 +15,12 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | USD/CHF | 107 | 52.3% | 43.0% a 61.6% | -0.6% | no se puede afirmar nada todavía |
 | GBP/USD | 107 | 49.5% | 40.2% a 58.9% | -5.9% | no se puede afirmar nada todavía |
 | EUR/GBP | 100 | 52.0% | 42.3% a 61.5% | -1.2% | no se puede afirmar nada todavía |
+| USD/JPY | 100 | 58.0% | 48.2% a 67.2% | +10.2% | no se puede afirmar nada todavía |
 | NZD/USD | 99 | 48.5% | 38.9% a 58.2% | -7.9% | no se puede afirmar nada todavía |
-| USD/JPY | 99 | 58.6% | 48.7% a 67.8% | +11.3% | no se puede afirmar nada todavía |
 | GBP/JPY | 94 | 56.4% | 46.3% a 66.0% | +7.1% | no se puede afirmar nada todavía |
 | EUR/JPY | 88 | 53.4% | 43.1% a 63.5% | +1.5% | no se puede afirmar nada todavía |
 | USD/CAD | 83 | 50.6% | 40.1% a 61.1% | -3.9% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 996 | 49.9% | 46.8% a 53.0% | -5.2% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 997 | 49.8% | 46.8% a 52.9% | -5.3% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -61,7 +61,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
 | 00:00 a 06:00 | 21:00 a 03:00 | 284 | 49.3% |
-| 06:00 a 13:00 | 03:00 a 10:00 | 314 | 51.0% |
+| 06:00 a 13:00 | 03:00 a 10:00 | 315 | 50.8% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 321 | 45.8% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 77 | 64.9% |
 
