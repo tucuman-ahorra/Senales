@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-14 16:45** (UTC) · 30 días con datos · 27.261 velas registradas · 1008 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-14 17:15** (UTC) · 30 días con datos · 27.277 velas registradas · 1008 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
