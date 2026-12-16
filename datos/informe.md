@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-16 08:15** (UTC) · 32 días con datos · 28.837 velas registradas · 1066 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-16 08:45** (UTC) · 32 días con datos · 28.857 velas registradas · 1072 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -11,48 +11,48 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
 | AUD/USD | 120 | 45.0% | 36.4% a 53.9% | -14.5% | no se puede afirmar nada todavía |
-| EUR/USD | 114 | 39.5% | 31.0% a 48.6% | -25.0% | por debajo del equilibrio |
-| USD/CHF | 114 | 54.4% | 45.2% a 63.2% | +3.3% | no se puede afirmar nada todavía |
+| EUR/USD | 116 | 38.8% | 30.4% a 47.9% | -26.3% | por debajo del equilibrio |
+| USD/CHF | 115 | 54.8% | 45.7% a 63.6% | +4.1% | no se puede afirmar nada todavía |
 | GBP/USD | 113 | 49.6% | 40.5% a 58.6% | -5.8% | no se puede afirmar nada todavía |
 | EUR/GBP | 108 | 50.9% | 41.6% a 60.2% | -3.2% | no se puede afirmar nada todavía |
-| NZD/USD | 106 | 48.1% | 38.8% a 57.5% | -8.6% | no se puede afirmar nada todavía |
+| NZD/USD | 107 | 48.6% | 39.3% a 58.0% | -7.7% | no se puede afirmar nada todavía |
 | USD/JPY | 106 | 58.5% | 49.0% a 67.4% | +11.1% | no se puede afirmar nada todavía |
 | GBP/JPY | 100 | 57.0% | 47.2% a 66.3% | +8.3% | no se puede afirmar nada todavía |
-| EUR/JPY | 96 | 53.1% | 43.2% a 62.8% | +0.9% | no se puede afirmar nada todavía |
-| USD/CAD | 89 | 49.4% | 39.3% a 59.6% | -6.1% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1066 | 50.4% | 47.4% a 53.4% | -4.3% | no se puede afirmar nada todavía |
+| EUR/JPY | 97 | 52.6% | 42.7% a 62.2% | -0.1% | no se puede afirmar nada todavía |
+| USD/CAD | 90 | 48.9% | 38.8% a 59.0% | -7.1% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1072 | 50.3% | 47.3% a 53.3% | -4.5% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
-| EUR/USD | 62 | 38.7% | 27.6% a 51.2% | -26.5% | por debajo del equilibrio |
+| EUR/USD | 64 | 37.5% | 26.7% a 49.7% | -28.7% | por debajo del equilibrio |
 | AUD/USD | 55 | 52.7% | 39.8% a 65.3% | +0.2% | no se puede afirmar nada todavía |
-| USD/CHF | 48 | 52.1% | 38.3% a 65.5% | -1.0% | no se puede afirmar nada todavía |
+| USD/CHF | 49 | 53.1% | 39.4% a 66.3% | +0.8% | no se puede afirmar nada todavía |
+| NZD/USD | 49 | 40.8% | 28.2% a 54.8% | -22.4% | no se puede afirmar nada todavía |
 | GBP/USD | 48 | 43.8% | 30.7% a 57.7% | -16.9% | no se puede afirmar nada todavía |
-| NZD/USD | 48 | 39.6% | 27.0% a 53.7% | -24.8% | no se puede afirmar nada todavía |
 | USD/JPY | 39 | 64.1% | 48.4% a 77.3% | +21.8% | no se puede afirmar nada todavía |
 | GBP/JPY | 31 | 61.3% | 43.8% a 76.3% | +16.5% | no se puede afirmar nada todavía |
 | EUR/JPY | 31 | 58.1% | 40.8% a 73.6% | +10.3% | no se puede afirmar nada todavía |
 | EUR/GBP | 29 | 48.3% | 31.4% a 65.6% | -8.3% | muy pocos datos |
-| USD/CAD | 25 | 44.0% | 26.7% a 62.9% | -16.4% | muy pocos datos |
-| TODOS LOS PARES | 416 | 49.3% | 44.5% a 54.1% | -6.4% | no se puede afirmar nada todavía |
+| USD/CAD | 26 | 42.3% | 25.5% a 61.1% | -19.6% | muy pocos datos |
+| TODOS LOS PARES | 421 | 49.2% | 44.4% a 53.9% | -6.6% | no se puede afirmar nada todavía |
 
 ## Muy fuerte (nivel 3)
 
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
-| EUR/USD | 50 | 42.0% | 29.4% a 55.8% | -20.2% | no se puede afirmar nada todavía |
+| EUR/USD | 52 | 40.4% | 28.2% a 53.9% | -23.3% | no se puede afirmar nada todavía |
+| USD/CHF | 43 | 51.2% | 36.8% a 65.4% | -2.8% | no se puede afirmar nada todavía |
 | AUD/USD | 42 | 57.1% | 42.2% a 70.9% | +8.6% | no se puede afirmar nada todavía |
-| USD/CHF | 42 | 50.0% | 35.5% a 64.5% | -5.0% | no se puede afirmar nada todavía |
-| NZD/USD | 39 | 41.0% | 27.1% a 56.6% | -22.1% | no se puede afirmar nada todavía |
+| NZD/USD | 40 | 42.5% | 28.5% a 57.8% | -19.2% | no se puede afirmar nada todavía |
 | GBP/USD | 39 | 43.6% | 29.3% a 59.0% | -17.2% | no se puede afirmar nada todavía |
 | USD/JPY | 35 | 65.7% | 49.2% a 79.2% | +24.9% | no se puede afirmar nada todavía |
 | EUR/GBP | 28 | 46.4% | 29.5% a 64.2% | -11.8% | muy pocos datos |
 | EUR/JPY | 25 | 48.0% | 30.0% a 66.5% | -8.8% | muy pocos datos |
 | GBP/JPY | 25 | 60.0% | 40.7% a 76.6% | +14.0% | muy pocos datos |
-| USD/CAD | 19 | 52.6% | 31.7% a 72.7% | -0.0% | muy pocos datos |
-| TODOS LOS PARES | 344 | 50.0% | 44.7% a 55.3% | -5.0% | no se puede afirmar nada todavía |
+| USD/CAD | 20 | 50.0% | 29.9% a 70.1% | -5.0% | muy pocos datos |
+| TODOS LOS PARES | 349 | 49.9% | 44.6% a 55.1% | -5.3% | no se puede afirmar nada todavía |
 
 ## Chequeo por franja horaria (todas las señales, todos los pares)
 
@@ -61,13 +61,13 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
 | 00:00 a 06:00 | 21:00 a 03:00 | 296 | 50.0% |
-| 06:00 a 13:00 | 03:00 a 10:00 | 339 | 51.3% |
+| 06:00 a 13:00 | 03:00 a 10:00 | 345 | 51.0% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 340 | 45.9% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 91 | 64.8% |
 
 ## Cuántas señales entran por día
 
-Promedio de señales por día (todos los niveles): AUD/USD 3.8, EUR/GBP 3.4, EUR/JPY 3.0, EUR/USD 3.6, GBP/JPY 3.1, GBP/USD 3.5, NZD/USD 3.3, USD/CAD 2.8, USD/CHF 3.6, USD/JPY 3.3. **Total: 33.3 por día.**
+Promedio de señales por día (todos los niveles): AUD/USD 3.8, EUR/GBP 3.4, EUR/JPY 3.0, EUR/USD 3.6, GBP/JPY 3.1, GBP/USD 3.5, NZD/USD 3.3, USD/CAD 2.8, USD/CHF 3.6, USD/JPY 3.3. **Total: 33.5 por día.**
 
 > Los números de esta página son resultados *teóricos* (entrada al abrir la vela siguiente, vencimiento al cerrarla, empate = pérdida). No incluyen spread, retrasos ni diferencias de precio de tu plataforma. Ningún resultado de acá es garantía de ganancia.
 ## Modelo de 30 minutos (en vivo)
