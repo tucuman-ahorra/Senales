@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-16 23:30** (UTC) · 32 días con datos · 29.451 velas registradas · 1091 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-17 00:15** (UTC) · 33 días con datos · 29.457 velas registradas · 1091 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -67,7 +67,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 
 ## Cuántas señales entran por día
 
-Promedio de señales por día (todos los niveles): AUD/USD 3.9, EUR/GBP 3.4, EUR/JPY 3.1, EUR/USD 3.7, GBP/JPY 3.2, GBP/USD 3.5, NZD/USD 3.5, USD/CAD 2.8, USD/CHF 3.7, USD/JPY 3.4. **Total: 34.1 por día.**
+Promedio de señales por día (todos los niveles): AUD/USD 3.8, EUR/GBP 3.3, EUR/JPY 3.0, EUR/USD 3.6, GBP/JPY 3.1, GBP/USD 3.4, NZD/USD 3.4, USD/CAD 2.8, USD/CHF 3.5, USD/JPY 3.3. **Total: 33.1 por día.**
 
 > Los números de esta página son resultados *teóricos* (entrada al abrir la vela siguiente, vencimiento al cerrarla, empate = pérdida). No incluyen spread, retrasos ni diferencias de precio de tu plataforma. Ningún resultado de acá es garantía de ganancia.
 ## Modelo de 30 minutos (en vivo)
