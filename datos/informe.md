@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-17 13:45** (UTC) · 33 días con datos · 29.997 velas registradas · 1135 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-17 14:15** (UTC) · 33 días con datos · 30.017 velas registradas · 1136 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -12,7 +12,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 |---|---|---|---|---|---|
 | AUD/USD | 126 | 46.8% | 38.3% a 55.5% | -11.0% | no se puede afirmar nada todavía |
 | EUR/USD | 123 | 38.2% | 30.1% a 47.0% | -27.4% | por debajo del equilibrio |
-| USD/CHF | 122 | 56.6% | 47.7% a 65.0% | +7.5% | no se puede afirmar nada todavía |
+| USD/CHF | 123 | 56.9% | 48.1% a 65.3% | +8.1% | no se puede afirmar nada todavía |
 | GBP/USD | 120 | 50.8% | 42.0% a 59.6% | -3.4% | no se puede afirmar nada todavía |
 | EUR/GBP | 113 | 50.4% | 41.4% a 59.5% | -4.2% | no se puede afirmar nada todavía |
 | NZD/USD | 113 | 51.3% | 42.2% a 60.3% | -2.5% | no se puede afirmar nada todavía |
@@ -20,7 +20,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | EUR/JPY | 105 | 52.4% | 42.9% a 61.7% | -0.5% | no se puede afirmar nada todavía |
 | GBP/JPY | 105 | 57.1% | 47.6% a 66.2% | +8.6% | no se puede afirmar nada todavía |
 | USD/CAD | 95 | 49.5% | 39.6% a 59.4% | -6.0% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1135 | 51.2% | 48.3% a 54.1% | -2.7% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1136 | 51.2% | 48.3% a 54.1% | -2.7% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -62,7 +62,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 |---|---|---|---|
 | 00:00 a 06:00 | 21:00 a 03:00 | 301 | 50.5% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 384 | 51.3% |
-| 13:00 a 21:00 | 10:00 a 18:00 | 358 | 48.0% |
+| 13:00 a 21:00 | 10:00 a 18:00 | 359 | 48.2% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 92 | 65.2% |
 
 ## Cuántas señales entran por día
