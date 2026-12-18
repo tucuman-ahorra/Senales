@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-18 07:45** (UTC) · 34 días con datos · 30.683 velas registradas · 1149 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-18 08:15** (UTC) · 34 días con datos · 30.703 velas registradas · 1150 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -11,8 +11,8 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
 | AUD/USD | 127 | 46.5% | 38.0% a 55.1% | -11.7% | no se puede afirmar nada todavía |
+| EUR/USD | 124 | 38.7% | 30.6% a 47.5% | -26.5% | por debajo del equilibrio |
 | USD/CHF | 124 | 56.5% | 47.7% a 64.9% | +7.3% | no se puede afirmar nada todavía |
-| EUR/USD | 123 | 38.2% | 30.1% a 47.0% | -27.4% | por debajo del equilibrio |
 | GBP/USD | 122 | 50.0% | 41.3% a 58.7% | -5.0% | no se puede afirmar nada todavía |
 | EUR/GBP | 117 | 49.6% | 40.7% a 58.5% | -5.8% | no se puede afirmar nada todavía |
 | USD/JPY | 115 | 60.0% | 50.9% a 68.5% | +14.0% | no se puede afirmar nada todavía |
@@ -20,7 +20,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | EUR/JPY | 106 | 52.8% | 43.4% a 62.1% | +0.4% | no se puede afirmar nada todavía |
 | GBP/JPY | 106 | 57.5% | 48.0% a 66.5% | +9.3% | no se puede afirmar nada todavía |
 | USD/CAD | 96 | 50.0% | 40.2% a 59.8% | -5.0% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1149 | 51.1% | 48.2% a 54.0% | -2.9% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1150 | 51.1% | 48.2% a 54.0% | -2.9% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -61,7 +61,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
 | 00:00 a 06:00 | 21:00 a 03:00 | 306 | 50.7% |
-| 06:00 a 13:00 | 03:00 a 10:00 | 391 | 50.9% |
+| 06:00 a 13:00 | 03:00 a 10:00 | 392 | 51.0% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 359 | 48.2% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 93 | 64.5% |
 
