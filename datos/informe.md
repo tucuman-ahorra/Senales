@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-21 07:45** (UTC) · 35 días con datos · 31.572 velas registradas · 1168 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-21 08:15** (UTC) · 35 días con datos · 31.592 velas registradas · 1178 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -11,16 +11,16 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
 | AUD/USD | 129 | 47.3% | 38.9% a 55.9% | -10.2% | no se puede afirmar nada todavía |
-| USD/CHF | 127 | 55.9% | 47.2% a 64.2% | +6.2% | no se puede afirmar nada todavía |
-| EUR/USD | 126 | 38.9% | 30.8% a 47.6% | -26.1% | por debajo del equilibrio |
-| GBP/USD | 124 | 50.8% | 42.1% a 59.4% | -3.5% | no se puede afirmar nada todavía |
+| USD/CHF | 129 | 55.8% | 47.2% a 64.1% | +6.0% | no se puede afirmar nada todavía |
+| EUR/USD | 128 | 39.1% | 31.0% a 47.7% | -25.8% | por debajo del equilibrio |
+| GBP/USD | 125 | 50.4% | 41.8% a 59.0% | -4.2% | no se puede afirmar nada todavía |
+| USD/JPY | 118 | 60.2% | 51.2% a 68.5% | +14.3% | no se puede afirmar nada todavía |
 | EUR/GBP | 117 | 49.6% | 40.7% a 58.5% | -5.8% | no se puede afirmar nada todavía |
-| USD/JPY | 117 | 59.8% | 50.8% a 68.3% | +13.7% | no se puede afirmar nada todavía |
 | NZD/USD | 116 | 51.7% | 42.7% a 60.6% | -1.7% | no se puede afirmar nada todavía |
-| GBP/JPY | 108 | 57.4% | 48.0% a 66.3% | +9.1% | no se puede afirmar nada todavía |
-| EUR/JPY | 107 | 52.3% | 43.0% a 61.6% | -0.6% | no se puede afirmar nada todavía |
-| USD/CAD | 97 | 49.5% | 39.7% a 59.3% | -6.0% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1168 | 51.2% | 48.3% a 54.1% | -2.7% | no se puede afirmar nada todavía |
+| GBP/JPY | 110 | 57.3% | 47.9% a 66.1% | +8.8% | no se puede afirmar nada todavía |
+| EUR/JPY | 108 | 52.8% | 43.4% a 61.9% | +0.3% | no se puede afirmar nada todavía |
+| USD/CAD | 98 | 50.0% | 40.3% a 59.7% | -5.0% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1178 | 51.3% | 48.4% a 54.1% | -2.6% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -32,11 +32,11 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | NZD/USD | 51 | 43.1% | 30.5% a 56.7% | -18.0% | no se puede afirmar nada todavía |
 | GBP/USD | 50 | 42.0% | 29.4% a 55.8% | -20.2% | no se puede afirmar nada todavía |
 | USD/JPY | 42 | 66.7% | 51.6% a 79.0% | +26.7% | no se puede afirmar nada todavía |
-| EUR/JPY | 37 | 59.5% | 43.5% a 73.7% | +13.0% | no se puede afirmar nada todavía |
-| GBP/JPY | 33 | 60.6% | 43.7% a 75.3% | +15.2% | no se puede afirmar nada todavía |
+| EUR/JPY | 38 | 60.5% | 44.7% a 74.4% | +15.0% | no se puede afirmar nada todavía |
+| GBP/JPY | 34 | 61.8% | 45.0% a 76.1% | +17.4% | no se puede afirmar nada todavía |
 | EUR/GBP | 31 | 51.6% | 34.8% a 68.0% | -1.9% | no se puede afirmar nada todavía |
 | USD/CAD | 28 | 46.4% | 29.5% a 64.2% | -11.8% | muy pocos datos |
-| TODOS LOS PARES | 450 | 50.2% | 45.6% a 54.8% | -4.6% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 452 | 50.4% | 45.8% a 55.0% | -4.2% | no se puede afirmar nada todavía |
 
 ## Muy fuerte (nivel 3)
 
@@ -48,11 +48,11 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | NZD/USD | 42 | 45.2% | 31.2% a 60.1% | -14.0% | no se puede afirmar nada todavía |
 | GBP/USD | 41 | 41.5% | 27.8% a 56.6% | -21.2% | no se puede afirmar nada todavía |
 | USD/JPY | 38 | 68.4% | 52.5% a 80.9% | +30.0% | no se puede afirmar nada todavía |
-| EUR/JPY | 30 | 53.3% | 36.1% a 69.8% | +1.3% | no se puede afirmar nada todavía |
+| EUR/JPY | 31 | 54.8% | 37.8% a 70.8% | +4.2% | no se puede afirmar nada todavía |
 | EUR/GBP | 29 | 48.3% | 31.4% a 65.6% | -8.3% | muy pocos datos |
-| GBP/JPY | 27 | 59.3% | 40.7% a 75.5% | +12.6% | muy pocos datos |
+| GBP/JPY | 28 | 60.7% | 42.4% a 76.4% | +15.4% | muy pocos datos |
 | USD/CAD | 22 | 54.5% | 34.7% a 73.1% | +3.6% | muy pocos datos |
-| TODOS LOS PARES | 376 | 51.1% | 46.0% a 56.1% | -3.0% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 378 | 51.3% | 46.3% a 56.3% | -2.5% | no se puede afirmar nada todavía |
 
 ## Chequeo por franja horaria (todas las señales, todos los pares)
 
@@ -61,13 +61,13 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
 | 00:00 a 06:00 | 21:00 a 03:00 | 308 | 50.3% |
-| 06:00 a 13:00 | 03:00 a 10:00 | 394 | 51.0% |
+| 06:00 a 13:00 | 03:00 a 10:00 | 404 | 51.2% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 367 | 48.0% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 99 | 66.7% |
 
 ## Cuántas señales entran por día
 
-Promedio de señales por día (todos los niveles): AUD/USD 3.7, EUR/GBP 3.3, EUR/JPY 3.1, EUR/USD 3.6, GBP/JPY 3.1, GBP/USD 3.5, NZD/USD 3.3, USD/CAD 2.8, USD/CHF 3.6, USD/JPY 3.3. **Total: 33.4 por día.**
+Promedio de señales por día (todos los niveles): AUD/USD 3.7, EUR/GBP 3.3, EUR/JPY 3.1, EUR/USD 3.7, GBP/JPY 3.1, GBP/USD 3.6, NZD/USD 3.3, USD/CAD 2.8, USD/CHF 3.7, USD/JPY 3.4. **Total: 33.7 por día.**
 
 > Los números de esta página son resultados *teóricos* (entrada al abrir la vela siguiente, vencimiento al cerrarla, empate = pérdida). No incluyen spread, retrasos ni diferencias de precio de tu plataforma. Ningún resultado de acá es garantía de ganancia.
 ## Modelo de 30 minutos (en vivo)
