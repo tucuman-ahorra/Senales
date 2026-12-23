@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-23 02:15** (UTC) · 37 días con datos · 33.210 velas registradas · 1225 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-23 02:45** (UTC) · 37 días con datos · 33.230 velas registradas · 1226 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -19,8 +19,8 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | EUR/GBP | 121 | 50.4% | 41.6% a 59.2% | -4.2% | no se puede afirmar nada todavía |
 | GBP/JPY | 115 | 58.3% | 49.1% a 66.9% | +10.7% | no se puede afirmar nada todavía |
 | EUR/JPY | 112 | 53.6% | 44.4% a 62.5% | +1.8% | no se puede afirmar nada todavía |
-| USD/CAD | 101 | 51.5% | 41.9% a 61.0% | -2.2% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1225 | 52.1% | 49.3% a 54.9% | -1.0% | no se puede afirmar nada todavía |
+| USD/CAD | 102 | 52.0% | 42.4% a 61.4% | -1.3% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1226 | 52.1% | 49.3% a 54.9% | -1.0% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -60,14 +60,14 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
-| 00:00 a 06:00 | 21:00 a 03:00 | 321 | 50.5% |
+| 00:00 a 06:00 | 21:00 a 03:00 | 322 | 50.6% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 422 | 51.9% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 376 | 48.9% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 106 | 68.9% |
 
 ## Cuántas señales entran por día
 
-Promedio de señales por día (todos los niveles): AUD/USD 3.6, EUR/GBP 3.3, EUR/JPY 3.0, EUR/USD 3.6, GBP/JPY 3.1, GBP/USD 3.6, NZD/USD 3.3, USD/CAD 2.7, USD/CHF 3.6, USD/JPY 3.3. **Total: 33.1 por día.**
+Promedio de señales por día (todos los niveles): AUD/USD 3.6, EUR/GBP 3.3, EUR/JPY 3.0, EUR/USD 3.6, GBP/JPY 3.1, GBP/USD 3.6, NZD/USD 3.3, USD/CAD 2.8, USD/CHF 3.6, USD/JPY 3.3. **Total: 33.1 por día.**
 
 > Los números de esta página son resultados *teóricos* (entrada al abrir la vela siguiente, vencimiento al cerrarla, empate = pérdida). No incluyen spread, retrasos ni diferencias de precio de tu plataforma. Ningún resultado de acá es garantía de ganancia.
 ## Modelo de 30 minutos (en vivo)
