@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-25 21:15** (UTC) · 39 días con datos · 35.261 velas registradas · 1297 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-25 23:15** (UTC) · 39 días con datos · 35.269 velas registradas · 1298 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -10,8 +10,8 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
+| GBP/USD | 142 | 51.4% | 43.3% a 59.5% | -2.3% | no se puede afirmar nada todavía |
 | AUD/USD | 141 | 47.5% | 39.5% a 55.7% | -9.7% | no se puede afirmar nada todavía |
-| GBP/USD | 141 | 51.8% | 43.6% a 59.9% | -1.6% | no se puede afirmar nada todavía |
 | USD/CHF | 140 | 55.7% | 47.4% a 63.7% | +5.9% | no se puede afirmar nada todavía |
 | EUR/USD | 139 | 39.6% | 31.8% a 47.9% | -24.8% | por debajo del equilibrio |
 | NZD/USD | 132 | 51.5% | 43.1% a 59.9% | -2.1% | no se puede afirmar nada todavía |
@@ -20,7 +20,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | GBP/JPY | 123 | 58.5% | 49.7% a 66.9% | +11.2% | no se puede afirmar nada todavía |
 | EUR/JPY | 118 | 55.1% | 46.1% a 63.8% | +4.7% | no se puede afirmar nada todavía |
 | USD/CAD | 108 | 51.9% | 42.5% a 61.0% | -1.5% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1297 | 52.1% | 49.4% a 54.8% | -1.0% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1298 | 52.1% | 49.4% a 54.8% | -1.0% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -63,7 +63,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 | 00:00 a 06:00 | 21:00 a 03:00 | 344 | 50.0% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 441 | 51.9% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 397 | 49.6% |
-| 21:00 a 24:00 | 18:00 a 21:00 | 115 | 67.8% |
+| 21:00 a 24:00 | 18:00 a 21:00 | 116 | 67.2% |
 
 ## Cuántas señales entran por día
 
