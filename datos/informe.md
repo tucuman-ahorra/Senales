@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-29 06:15** (UTC) · 41 días con datos · 36.361 velas registradas · 1321 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-29 07:45** (UTC) · 41 días con datos · 36.421 velas registradas · 1322 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -10,7 +10,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 
 | Par | Señales | Acierto | Rango | Ganancia esperada | Lectura |
 |---|---|---|---|---|---|
-| AUD/USD | 146 | 47.9% | 40.0% a 56.0% | -8.9% | no se puede afirmar nada todavía |
+| AUD/USD | 147 | 48.3% | 40.4% a 56.3% | -8.2% | no se puede afirmar nada todavía |
 | GBP/USD | 142 | 51.4% | 43.3% a 59.5% | -2.3% | no se puede afirmar nada todavía |
 | USD/CHF | 140 | 55.7% | 47.4% a 63.7% | +5.9% | no se puede afirmar nada todavía |
 | EUR/USD | 140 | 39.3% | 31.6% a 47.6% | -25.4% | por debajo del equilibrio |
@@ -20,7 +20,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | GBP/JPY | 123 | 58.5% | 49.7% a 66.9% | +11.2% | no se puede afirmar nada todavía |
 | EUR/JPY | 122 | 54.9% | 46.1% a 63.5% | +4.3% | no se puede afirmar nada todavía |
 | USD/CAD | 111 | 51.4% | 42.2% a 60.4% | -2.4% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1321 | 52.1% | 49.4% a 54.8% | -1.0% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1322 | 52.1% | 49.4% a 54.8% | -1.0% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -61,7 +61,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
 | 00:00 a 06:00 | 21:00 a 03:00 | 360 | 50.0% |
-| 06:00 a 13:00 | 03:00 a 10:00 | 446 | 52.0% |
+| 06:00 a 13:00 | 03:00 a 10:00 | 447 | 52.1% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 399 | 49.6% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 116 | 67.2% |
 
