@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-30 02:15** (UTC) · 42 días con datos · 37.127 velas registradas · 1350 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-30 02:45** (UTC) · 42 días con datos · 37.147 velas registradas · 1351 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -12,7 +12,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 |---|---|---|---|---|---|
 | AUD/USD | 147 | 48.3% | 40.4% a 56.3% | -8.2% | no se puede afirmar nada todavía |
 | GBP/USD | 145 | 51.7% | 43.7% a 59.7% | -1.7% | no se puede afirmar nada todavía |
-| NZD/USD | 144 | 50.7% | 42.6% a 58.7% | -3.7% | no se puede afirmar nada todavía |
+| NZD/USD | 145 | 51.0% | 43.0% a 59.0% | -3.0% | no se puede afirmar nada todavía |
 | USD/CHF | 143 | 55.2% | 47.1% a 63.2% | +5.0% | no se puede afirmar nada todavía |
 | EUR/USD | 143 | 39.2% | 31.5% a 47.3% | -25.6% | por debajo del equilibrio |
 | USD/JPY | 132 | 61.4% | 52.8% a 69.2% | +16.6% | supera el equilibrio, pero puede ser azar por probar varios pares |
@@ -20,7 +20,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | GBP/JPY | 130 | 57.7% | 49.1% a 65.8% | +9.6% | no se puede afirmar nada todavía |
 | EUR/JPY | 125 | 55.2% | 46.5% a 63.6% | +4.9% | no se puede afirmar nada todavía |
 | USD/CAD | 111 | 51.4% | 42.2% a 60.4% | -2.4% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1350 | 52.1% | 49.4% a 54.7% | -1.1% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1351 | 52.1% | 49.4% a 54.8% | -1.0% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -28,7 +28,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 |---|---|---|---|---|---|
 | EUR/USD | 73 | 38.4% | 28.1% a 49.8% | -27.1% | por debajo del equilibrio |
 | AUD/USD | 64 | 57.8% | 45.6% a 69.1% | +9.8% | no se puede afirmar nada todavía |
-| NZD/USD | 56 | 46.4% | 34.0% a 59.3% | -11.8% | no se puede afirmar nada todavía |
+| NZD/USD | 57 | 47.4% | 35.0% a 60.1% | -10.0% | no se puede afirmar nada todavía |
 | GBP/USD | 54 | 40.7% | 28.7% a 54.0% | -22.6% | no se puede afirmar nada todavía |
 | USD/CHF | 53 | 52.8% | 39.7% a 65.6% | +0.4% | no se puede afirmar nada todavía |
 | GBP/JPY | 44 | 65.9% | 51.1% a 78.1% | +25.2% | no se puede afirmar nada todavía |
@@ -36,7 +36,7 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | USD/JPY | 42 | 66.7% | 51.6% a 79.0% | +26.7% | no se puede afirmar nada todavía |
 | EUR/GBP | 36 | 55.6% | 39.6% a 70.5% | +5.6% | no se puede afirmar nada todavía |
 | USD/CAD | 30 | 50.0% | 33.2% a 66.8% | -5.0% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 496 | 52.4% | 48.0% a 56.8% | -0.4% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 497 | 52.5% | 48.1% a 56.9% | -0.2% | no se puede afirmar nada todavía |
 
 ## Muy fuerte (nivel 3)
 
@@ -60,14 +60,14 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 
 | Franja (UTC) | Equivale en Tucumán | Señales | Acierto |
 |---|---|---|---|
-| 00:00 a 06:00 | 21:00 a 03:00 | 364 | 50.3% |
+| 00:00 a 06:00 | 21:00 a 03:00 | 365 | 50.4% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 456 | 52.0% |
 | 13:00 a 21:00 | 10:00 a 18:00 | 407 | 49.4% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 123 | 66.7% |
 
 ## Cuántas señales entran por día
 
-Promedio de señales por día (todos los niveles): AUD/USD 3.5, EUR/GBP 3.1, EUR/JPY 3.0, EUR/USD 3.4, GBP/JPY 3.1, GBP/USD 3.5, NZD/USD 3.4, USD/CAD 2.6, USD/CHF 3.4, USD/JPY 3.1. **Total: 32.1 por día.**
+Promedio de señales por día (todos los niveles): AUD/USD 3.5, EUR/GBP 3.1, EUR/JPY 3.0, EUR/USD 3.4, GBP/JPY 3.1, GBP/USD 3.5, NZD/USD 3.5, USD/CAD 2.6, USD/CHF 3.4, USD/JPY 3.1. **Total: 32.2 por día.**
 
 > Los números de esta página son resultados *teóricos* (entrada al abrir la vela siguiente, vencimiento al cerrarla, empate = pérdida). No incluyen spread, retrasos ni diferencias de precio de tu plataforma. Ningún resultado de acá es garantía de ganancia.
 ## Modelo de 30 minutos (en vivo)
