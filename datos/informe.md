@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-31 12:45** (UTC) · 43 días con datos · 38.473 velas registradas · 1414 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-31 15:45** (UTC) · 43 días con datos · 38.597 velas registradas · 1415 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -15,12 +15,12 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | NZD/USD | 152 | 50.7% | 42.8% a 58.5% | -3.8% | no se puede afirmar nada todavía |
 | USD/CHF | 149 | 56.4% | 48.4% a 64.1% | +7.1% | no se puede afirmar nada todavía |
 | EUR/USD | 149 | 40.3% | 32.7% a 48.3% | -23.5% | por debajo del equilibrio |
-| USD/JPY | 138 | 62.3% | 54.0% a 70.0% | +18.4% | supera el equilibrio, pero puede ser azar por probar varios pares |
+| USD/JPY | 139 | 62.6% | 54.3% a 70.2% | +18.9% | supera el equilibrio, pero puede ser azar por probar varios pares |
 | GBP/JPY | 136 | 57.4% | 49.0% a 65.4% | +9.0% | no se puede afirmar nada todavía |
 | EUR/GBP | 135 | 50.4% | 42.0% a 58.7% | -4.3% | no se puede afirmar nada todavía |
 | EUR/JPY | 132 | 54.5% | 46.0% a 62.8% | +3.6% | no se puede afirmar nada todavía |
 | USD/CAD | 118 | 52.5% | 43.6% a 61.3% | -0.2% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 1414 | 52.5% | 49.9% a 55.1% | -0.3% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 1415 | 52.5% | 49.9% a 55.1% | -0.2% | no se puede afirmar nada todavía |
 
 ## Fuerte o mejor (nivel ≥ 2)
 
@@ -31,12 +31,12 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | NZD/USD | 60 | 46.7% | 34.6% a 59.1% | -11.3% | no se puede afirmar nada todavía |
 | USD/CHF | 56 | 53.6% | 40.7% a 66.0% | +1.8% | no se puede afirmar nada todavía |
 | GBP/USD | 55 | 40.0% | 28.1% a 53.2% | -24.0% | no se puede afirmar nada todavía |
+| USD/JPY | 46 | 67.4% | 53.0% a 79.1% | +28.0% | supera el equilibrio, pero puede ser azar por probar varios pares |
 | EUR/JPY | 46 | 58.7% | 44.3% a 71.7% | +11.5% | no se puede afirmar nada todavía |
-| USD/JPY | 45 | 66.7% | 52.1% a 78.6% | +26.7% | no se puede afirmar nada todavía |
 | GBP/JPY | 45 | 64.4% | 49.8% a 76.8% | +22.4% | no se puede afirmar nada todavía |
 | EUR/GBP | 37 | 56.8% | 40.9% a 71.3% | +7.8% | no se puede afirmar nada todavía |
 | USD/CAD | 31 | 51.6% | 34.8% a 68.0% | -1.9% | no se puede afirmar nada todavía |
-| TODOS LOS PARES | 516 | 52.5% | 48.2% a 56.8% | -0.2% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 517 | 52.6% | 48.3% a 56.9% | -0.0% | no se puede afirmar nada todavía |
 
 ## Muy fuerte (nivel 3)
 
@@ -47,12 +47,12 @@ Cómo leerlo: *Rango* es el margen razonable del acierto real dado el tamaño de
 | USD/CHF | 50 | 52.0% | 38.5% a 65.2% | -1.2% | no se puede afirmar nada todavía |
 | NZD/USD | 50 | 48.0% | 34.8% a 61.5% | -8.8% | no se puede afirmar nada todavía |
 | GBP/USD | 46 | 39.1% | 26.4% a 53.5% | -25.7% | no se puede afirmar nada todavía |
-| USD/JPY | 41 | 68.3% | 53.0% a 80.4% | +29.8% | supera el equilibrio, pero puede ser azar por probar varios pares |
+| USD/JPY | 42 | 69.0% | 54.0% a 80.9% | +31.2% | supera el equilibrio, pero puede ser azar por probar varios pares |
 | GBP/JPY | 38 | 63.2% | 47.3% a 76.6% | +20.0% | no se puede afirmar nada todavía |
 | EUR/JPY | 36 | 52.8% | 37.0% a 68.0% | +0.3% | no se puede afirmar nada todavía |
 | EUR/GBP | 35 | 54.3% | 38.2% a 69.5% | +3.1% | no se puede afirmar nada todavía |
 | USD/CAD | 25 | 60.0% | 40.7% a 76.6% | +14.0% | muy pocos datos |
-| TODOS LOS PARES | 436 | 53.2% | 48.5% a 57.8% | +1.1% | no se puede afirmar nada todavía |
+| TODOS LOS PARES | 437 | 53.3% | 48.6% a 57.9% | +1.3% | no se puede afirmar nada todavía |
 
 ## Chequeo por franja horaria (todas las señales, todos los pares)
 
@@ -62,7 +62,7 @@ Si el acierto se concentra en una sola franja, sobre todo la de cierre diario (2
 |---|---|---|---|
 | 00:00 a 06:00 | 21:00 a 03:00 | 381 | 50.4% |
 | 06:00 a 13:00 | 03:00 a 10:00 | 491 | 52.5% |
-| 13:00 a 21:00 | 10:00 a 18:00 | 416 | 50.2% |
+| 13:00 a 21:00 | 10:00 a 18:00 | 417 | 50.4% |
 | 21:00 a 24:00 | 18:00 a 21:00 | 126 | 65.9% |
 
 ## Cuántas señales entran por día
