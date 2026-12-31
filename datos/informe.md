@@ -1,6 +1,6 @@
 # Informe automático del escáner
 
-Datos desde **2026-11-03 04:15** hasta **2026-12-31 18:45** (UTC) · 43 días con datos · 38.713 velas registradas · 1421 señales.
+Datos desde **2026-11-03 04:15** hasta **2026-12-31 19:15** (UTC) · 43 días con datos · 38.733 velas registradas · 1421 señales.
 
 Equilibrio con pago 90%: **52.6%**. Un resultado por debajo no gana plata; hace falta superarlo con margen.
 
@@ -74,16 +74,16 @@ Promedio de señales por día (todos los niveles): AUD/USD 3.5, EUR/GBP 3.1, EUR
 
 Cada señal que el modelo marcó en datos recientes (todos posteriores a 2025, que el modelo nunca vio al entrenar), con su resultado teórico. **Esta es la prueba real.**
 
-**Total:** 417 señales · acierto **53.0%** (rango 48.2% a 57.7%) · ganancia esperada +0.7% por operación · equilibrio 52.6% → no se puede afirmar nada todavía.
+**Total:** 419 señales · acierto **53.2%** (rango 48.4% a 57.9%) · ganancia esperada +1.1% por operación · equilibrio 52.6% → no se puede afirmar nada todavía.
 
 | Par | Señales | Acierto |
 |---|---|---|
-| AUD/USD | 87 | 62.1% |
+| AUD/USD | 88 | 62.5% |
 | EUR/GBP | 48 | 62.5% |
 | EUR/JPY | 29 | 51.7% |
 | EUR/USD | 79 | 30.4% |
 | GBP/JPY | 13 | 46.2% |
-| GBP/USD | 57 | 57.9% |
+| GBP/USD | 58 | 58.6% |
 | NZD/USD | 60 | 50.0% |
 | USD/CAD | 10 | 70.0% |
 | USD/CHF | 19 | 73.7% |
